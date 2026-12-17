@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">ccnuu terminal profile banner</title>
+  <desc id="desc">A dark terminal window showing whoami and the tools ccnuu uses.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#152137" stroke-width="1"/>
+    </pattern>
+    <clipPath id="window-content">
+      <rect x="30" y="60" width="1140" height="198" rx="14"/>
+    </clipPath>
+    <linearGradient id="scan-gradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#45e6a8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#64a8ff" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#ff77ba" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .mono { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .pulse { animation: pulse 3.8s ease-in-out infinite; }
+      @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.86; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect width="1200" height="280" fill="#070b12"/>
+  <rect width="1200" height="280" fill="url(#grid)" opacity="0.72"/>
+  <rect x="28" y="20" width="1144" height="240" rx="16" fill="#0b111c" stroke="#24324b" stroke-width="2"/>
+  <path d="M28 36a16 16 0 0 1 16-16h1112a16 16 0 0 1 16 16v24H28z" fill="#101827"/>
+  <circle cx="56" cy="40" r="6" fill="#ff5f57"/>
+  <circle cx="78" cy="40" r="6" fill="#febc2e"/>
+  <circle cx="100" cy="40" r="6" fill="#28c840"/>
+  <text x="1168" y="44" text-anchor="end" fill="#62708b" class="mono" font-size="12">ccnuu@github: ~</text>
+  <rect x="30" y="58" width="1140" height="2" fill="url(#scan-gradient)" opacity="0">
+    <animate attributeName="y" values="58;250" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.22;0.16;0" keyTimes="0;0.12;0.85;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <g clip-path="url(#window-content)">
+    <rect x="112" y="84" width="6" height="6" fill="#f6f8ff" opacity="0.68">
+      <animate attributeName="x" values="112;748;286;1018;492;868;164;612;112" dur="2.3s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="84;178;212;74;126;224;158;102;84" dur="2.3s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.68;0;0.35;0;0;0.55;0;0.25;0.68" dur="2.3s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="842" y="214" width="5" height="5" fill="#64a8ff" opacity="0.52">
+      <animate attributeName="x" values="842;104;566;944;332;1104;648;214;842" dur="2.9s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="214;102;146;236;88;164;222;124;214" dur="2.9s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.52;0;0.6;0;0;0.48;0;0;0.52" dur="2.9s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="430" y="176" width="4" height="6" fill="#ff77ba" opacity="0">
+      <animate attributeName="x" values="430;970;74;680;1078;214;548;888;430" dur="3.3s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="176;96;228;134;78;190;104;240;176" dur="3.3s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.64;0;0;0.42;0;0.58;0;0" dur="3.3s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="692" y="72" width="7" height="4" fill="#9fb3d3" opacity="0.38">
+      <animate attributeName="x" values="692;188;838;374;1070;56;482;936;692" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="72;142;218;112;194;86;236;150;72" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.38;0;0;0.5;0;0;0.62;0;0.38" dur="3.7s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="266" y="110" width="4" height="4" fill="#45e6a8" opacity="0">
+      <animate attributeName="x" values="266;890;122;520;1004;718;350;58;266" dur="4.1s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="110;202;76;168;94;234;128;182;110" dur="4.1s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;0.56;0;0.4;0;0;0.48;0" dur="4.1s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1028" y="162" width="5" height="5" fill="#ffffff" opacity="0.55">
+      <animate attributeName="x" values="1028;342;766;128;604;950;44;454;1028" dur="4.7s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="162;84;242;194;78;118;220;140;162" dur="4.7s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0;0;0;0.46;0;0.32;0;0.55" dur="4.7s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="156" y="92" width="6" height="4" fill="#64a8ff" opacity="0">
+      <animate attributeName="x" values="156;708;1104;428;876;244;1016;576;156" dur="5.1s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="92;174;112;232;82;152;206;124;92" dur="5.1s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.5;0;0;0.38;0;0;0.6;0" dur="5.1s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="550" y="236" width="5" height="5" fill="#ff77ba" opacity="0.42">
+      <animate attributeName="x" values="550;92;828;284;1030;668;404;982;550" dur="2.7s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="236;116;188;82;144;242;98;168;236" dur="2.7s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.42;0;0.54;0;0;0.3;0;0.52;0.42" dur="2.7s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="940" y="78" width="4" height="6" fill="#9fb3d3" opacity="0">
+      <animate attributeName="x" values="940;474;216;762;110;632;1044;364;940" dur="5.9s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="78;160;226;132;204;72;176;102;78" dur="5.9s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.48;0;0.6;0;0;0.36;0;0" dur="5.9s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="322" y="142" width="7" height="5" fill="#f6f8ff" opacity="0.62">
+      <animate attributeName="x" values="322;1046;590;148;824;512;72;742;322" dur="4.3s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="142;196;86;238;176;114;74;216;142" dur="4.3s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.62;0;0;0.38;0;0.5;0;0;0.62" dur="4.3s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g class="mono" font-size="17">
+    <text x="62" y="94" fill="#45e6a8">ccnuu@github</text>
+    <text x="180" y="94" fill="#61708d">:</text>
+    <text x="192" y="94" fill="#64a8ff">~</text>
+    <text x="208" y="94" fill="#e7ecf5">$ whoami</text>
+    <text x="410" y="94" fill="#f7d36d">ccnuu</text>
+    <text x="62" y="128" fill="#45e6a8">ccnuu@github</text>
+    <text x="180" y="128" fill="#61708d">:</text>
+    <text x="192" y="128" fill="#64a8ff">~</text>
+    <text x="208" y="128" fill="#e7ecf5">$ cat focus.txt</text>
+    <text x="410" y="128" fill="#e7ecf5">systems · games · writing</text>
+    <text x="62" y="162" fill="#45e6a8">ccnuu@github</text>
+    <text x="180" y="162" fill="#61708d">:</text>
+    <text x="192" y="162" fill="#64a8ff">~</text>
+    <text x="208" y="162" fill="#e7ecf5">$ ls tools/</text>
+    <text x="410" y="162" fill="#ff77ba">c</text>
+    <text x="450" y="162" fill="#ff77ba">java</text>
+  </g>
+  <rect x="62" y="188" width="12" height="21" rx="2" fill="#45e6a8" class="cursor"/>
+  <g filter="url(#glow)">
+    <text x="1138" y="110" text-anchor="end" fill="#ff77ba" class="mono pulse" font-size="46" font-weight="700" letter-spacing="3">ccnuu</text>
+    <text x="1138" y="142" text-anchor="end" fill="#6f86aa" class="mono" font-size="12" letter-spacing="2.5">BUILD IN PUBLIC</text>
+  </g>
+  <g opacity="0.8">
+    <rect x="1136" y="184" width="8" height="8" fill="#45e6a8"/>
+    <rect x="1124" y="196" width="8" height="8" fill="#64a8ff"/>
+    <rect x="1136" y="208" width="8" height="8" fill="#ff77ba"/>
+  </g>
+  <g clip-path="url(#window-content)">
+    <rect x="120" y="150" width="420" height="2" fill="#e7ecf5" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.28;0;0;0;0.18;0;0;0.34;0;0" dur="3.4s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="x" values="120;520;80;760;120;650;90;490;120;800;70;400" dur="3.4s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="150;94;214;132;170;82;198;112;150;226;96;144" dur="3.4s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+    <rect x="720" y="106" width="300" height="3" fill="#64a8ff" opacity="0">
+      <animate attributeName="opacity" values="0;0.2;0;0;0;0.26;0;0;0;0.16;0;0" dur="4.1s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="x" values="720;160;860;300;720;90;600;840;720;220;760;480" dur="4.1s" calcMode="discrete" repeatCount="indefinite"/>
+      <animate attributeName="y" values="106;190;74;222;130;158;92;210;114;182;78;146" dur="4.1s" calcMode="discrete" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
